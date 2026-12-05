@@ -21,7 +21,7 @@
 # For CI it can be pushed to ghcr.io to skip the builder build entirely.
 # =============================================================================
 
-FROM postgres:18.6
+FROM postgres:19.0
 
 # Install build dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
